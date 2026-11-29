@@ -1,10 +1,10 @@
 public class Main {
     public static void main(String[] args) {
 
-        System.out.println("NAME: EVANS AGBU TSOMA");
-        System.out.println("MATRIC NUMBER: CIS/CSC/24/002");
+        System.out.println("NAME: OMALE MONDAY OJODOMO");
+        System.out.println("MATRIC NUMBER: CIS/CSC/24/113");
         System.out.println("DEPARTMENT: COMPUTER SCIENCE");
-        System.out.println("FAVOURITE QUOTE: GO HARD OR GO HOME");
+        System.out.println("FAVOURITE QUOTE: NEVER GIVE UP");
 
     }
 }
